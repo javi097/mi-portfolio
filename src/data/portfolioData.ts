@@ -69,5 +69,22 @@ export const initialProjects: Project[] = [
       "46 tests unitarios en Vitest",
       "Accesible WAI-ARIA (@base-ui/react)"],
   },
+  {
+    id: "hoardex",
+    title: "Hoardex — Gestor de Colecciones",
+    description: "Aplicación web para organizar colecciones personales con búsqueda automática en APIs externas, sincronización en la nube y funciones sociales.",
+    longDescription: "Plataforma Local-First para catalogar videojuegos, libros, películas/series, música y juegos de mesa. Combina almacenamiento en el navegador con sincronización en Supabase (PostgreSQL + RLS), autenticación OAuth, muro social con reacciones y comentarios, y resumen anual estilo Wrapped.",
+    technologies: ["React", "TypeScript", "Tailwind", "Zustand", "Supabase", "Vitest", "React Router"],
+    category: "Frontend",
+    githubUrl: "https://github.com/javi097/hoardex",
+    demoUrl: "https://hoardex-one.vercel.app/",
+    featured: true,
+    highlights: [
+      "Arquitectura Local-First con sincronización en Supabase y políticas RLS",
+      "Autocompletado conectado a 5 APIs externas (RAWG, TMDB, OpenLibrary, MusicBrainz y BGG)",
+      "Muro social en tiempo real con likes, comentarios, notificaciones y perfiles públicos/privados",
+      "Autenticación completa (Email, Google y GitHub) más modo invitado sin persistencia",
+    ],
+  },
 
 ];
